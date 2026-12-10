@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RezkaGo — Дивитися фільми онлайн у HD 720p / 480p</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Верхня шапка у стилі HDRezka / KinoGo -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-logo" id="brandLogo" title="На головну RezkaGo">
+        <div class="brand-icon">RG</div>
+        <div class="brand-text-wrap">
+          <div class="brand-title">REZKA<span>GO</span></div>
+          <div class="brand-sub">Фільми онлайн українською</div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Розділи сайту">
+        <button type="button" class="nav-tab active" data-cat="all">
+          Усі <span class="nav-count" id="countAll">10</span>
+        </button>
+        <button type="button" class="nav-tab" data-cat="movie">
+          Фільми <span class="nav-count" id="countMovies">10</span>
+        </button>
+        <button type="button" class="nav-tab" data-cat="bookmarks">
+          ★ Закладки <span class="nav-count" id="countBookmarks">0</span>
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Пошук: Драйв, 28 днів, Бійцівський клуб..."
+            autocomplete="off"
+          />
+          <button type="button" class="search-clear" id="searchClearBtn" title="Очистити">✕</button>
+        </div>
+        <button type="button" class="btn-header btn-plus-header" id="btnOpenPlusHeader">
+          👑 Акаунт+ • 99 грн
+        </button>
+        <button type="button" class="btn-header" id="btnThemeToggle">
+          ☀️ Денний режим
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Центральний контейнер порталу -->
+  <main class="portal-shell">
+    <!-- Інфо-смуга доступних озвучок і роздільних здатностей -->
+    <div class="top-notice-strip">
+      <div>Онлайн-кінотеатр <strong>RezkaGo</strong> — безкоштовний перегляд у 480p або <strong>720p HD з підпискою Акаунт+</strong></div>
+      <div class="strip-pills">
+        <span class="strip-pill pill-ua">UA: Український дубляж</span>
+        <span class="strip-pill pill-kubik">RU: Кубик в Кубе</span>
+        <span class="strip-pill">480p Безкоштовно</span>
+        <span class="strip-pill pill-plus" id="btnStripPlus">👑 720p HD — Акаунт+ (99 грн/міс)</span>
+      </div>
+    </div>
+
+    <!-- ==================== 1. СТОРІНКА КАТАЛОГУ ==================== -->
+    <section class="catalog-section" id="catalogSection">
+      <div class="section-head">
+        <div class="section-title-group">
+          <h1>
+            <span class="section-title-bar"></span>
+            <span id="sectionTitleText">Фільми онлайн у HD</span>
+          </h1>
+          <p class="section-subtitle" id="sectionSubtitle">
+            Культові фільми з вибором українського дубляжу та озвучки «Кубик в Кубе»
+          </p>
+        </div>
+      </div>
+
+      <!-- Фільтри KinoGo / HDRezka -->
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="filterGenre">Жанр:</label>
+          <select id="filterGenre" class="filter-select">
+            <option value="all">Усі жанри</option>
+            <option value="Бойовик">Бойовик</option>
+            <option value="Трилер">Трилер</option>
+            <option value="Драма">Драма</option>
+            <option value="Кримінал">Кримінал</option>
+            <option value="Фантастика">Фантастика</option>
+            <option value="Жахи">Жахи</option>
+            <option value="Детектив">Детектив</option>
+            <option value="Мелодрама">Мелодрама</option>
+            <option value="Комедія">Комедія</option>
+            <option value="Військовий">Військовий</option>
+            <option value="Історія">Історія</option>
+            <option value="Біографія">Біографія</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterVoice">Озвучка:</label>
+          <select id="filterVoice" class="filter-select">
+            <option value="all">Усі озвучки (UA + RU)</option>
+            <option value="ua-dub">Український дубляж (UA)</option>
+            <option value="ru-kubik">Кубик в Кубе (RU)</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterQuality">Якість:</label>
+          <select id="filterQuality" class="filter-select">
+            <option value="all">480p та 720p (Акаунт+)</option>
+            <option value="480p">480p SD (Безкоштовно)</option>
+            <option value="720p">👑 720p HD (Акаунт+)</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterSort">Сортування:</label>
+          <select id="filterSort" class="filter-select">
+            <option value="popular">За замовчуванням</option>
+            <option value="imdb">За рейтингом IMDb</option>
+            <option value="kp">За рейтингом Кінопошук</option>
+            <option value="year">За роком виходу</option>
+          </select>
+        </div>
+
+        <button type="button" class="filter-reset-btn" id="filterResetBtn">Скинути</button>
+      </div>
+
+      <!-- Сітка карток -->
+      <div class="movies-grid" id="moviesGrid"></div>
+    </section>
+
+    <!-- ==================== 2. СТОРІНКА ПЕРЕГЛЯДУ (HDRezka / KinoGo) ==================== -->
+    <section class="watch-section" id="watchSection">
+      <div class="breadcrumbs-bar">
+        <span id="breadcrumbTrail">Головна / Фільми</span>
+        <button type="button" class="back-btn" id="btnBackCatalog">← Назад до каталогу</button>
+      </div>
+
+      <div class="watch-title-header">
+        <div class="watch-title-row">
+          <h1 id="watchTitleRu">Назва фільму</h1>
+          <span class="watch-quality-pill">480p / 👑 720p+</span>
+        </div>
+        <div class="watch-orig-title" id="watchOrigLine">Original Title</div>
+      </div>
+
+      <!-- Постер + Таблиця параметрів -->
+      <div class="watch-info-grid">
+        <div class="watch-poster-col">
+          <div class="watch-poster-frame">
+            <img id="watchPosterImg" src="" alt="Постер" />
+          </div>
+          <button type="button" class="btn-bookmark-full" id="btnWatchBookmark">
+            ☆ Додати в закладки
+          </button>
+        </div>
+
+        <div class="watch-meta-col">
+          <table class="info-table">
+            <tbody id="watchInfoTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Сюжет -->
+      <div class="synopsis-box">
+        <h2 id="watchSynopsisTitle">Про що фільм:</h2>
+        <p id="watchSynopsisText"></p>
+      </div>
+
+      <!-- ==================== ОНЛАЙН-ПЛЕЄР ==================== -->
+      <div class="player-wrapper-card">
+        <div class="player-top-header">
+          <h2 id="playerHeaderTitle">Дивитися онлайн</h2>
+          <div>
+            <input type="file" id="customVideoInput" accept="video/*" hidden />
+            <button
+              type="button"
+              class="custom-file-btn"
+              id="btnAttachCustomVideo"
+              title="Ви можете підключити власний .mp4 / .webm файл з комп'ютера для обраної озвучки та роздільної здатності"
+            >
+              📁 Свій відеофайл (.mp4 / .webm)
+            </button>
+          </div>
+        </div>
+
+        <!-- Перемикачі озвучки, якості та сезонів/серій у стилі HDRezka -->
+        <div class="translator-panel">
+          <div class="selector-row">
+            <span class="selector-label">В озвучці:</span>
+            <div class="tabs-list" id="voiceTabsList"></div>
+          </div>
+
+          <div class="selector-row">
+            <span class="selector-label">Якість:</span>
+            <div class="tabs-list" id="topQualityTabsList"></div>
+          </div>
+
+          <!-- Блок сезонів і серій -->
+          <div class="series-controls-wrap" id="seriesControlsWrap">
+            <div class="selector-row">
+              <span class="selector-label">Сезон:</span>
+              <div class="tabs-list" id="seasonTabsList"></div>
+            </div>
+            <div class="selector-row">
+              <span class="selector-label">Серія:</span>
+              <div class="tabs-list" id="episodeTabsList"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Відео-сцена -->
+        <div class="video-stage" id="videoStage">
+          <video id="cinemaVideo" playsinline preload="metadata"></video>
+
+          <div class="player-toast" id="playerToast">Кубик в Кубе • 480p</div>
+
+          <div class="big-play-overlay" id="bigPlayOverlay">
+            <button type="button" class="big-play-btn" aria-label="Відтворити">▶</button>
+          </div>
+
+          <div class="player-controls">
+            <div class="timeline-container" id="timelineContainer" title="Перемотування">
+              <div class="timeline-track">
+                <div class="timeline-progress" id="timelineProgress"></div>
+              </div>
+            </div>
+
+            <div class="controls-row">
+              <div class="controls-left">
+                <button type="button" class="ctrl-btn" id="btnPlayPause" title="Пуск / Пауза (Пробіл)">▶</button>
+                <button type="button" class="ctrl-btn" id="btnRewind" title="-5 сек">↺ 5</button>
+                <button type="button" class="ctrl-btn" id="btnForward" title="+5 сек">5 ↻</button>
+
+                <div class="volume-wrap">
+                  <button type="button" class="ctrl-btn" id="btnMute" title="Звук (M)">🔊</button>
+                  <input
+                    type="range"
+                    class="volume-slider"
+                    id="volumeSlider"
+                    min="0"
+                    max="1"
+                    step="0.05"
+                    value="0.7"
+                    title="Гучність"
+                  />
+                </div>
+
+                <span class="time-readout" id="timeReadout">00:00 / 00:00</span>
+              </div>
+
+              <div class="controls-right">
+                <div class="inline-quality-switch" id="inlineQualitySwitch"></div>
+
+                <select class="speed-select" id="speedSelect" title="Швидкість відтворення">
+                  <option value="0.75">0.75x</option>
+                  <option value="1" selected>1.0x</option>
+                  <option value="1.25">1.25x</option>
+                  <option value="1.5">1.5x</option>
+                  <option value="2">2.0x</option>
+                </select>
+
+                <button type="button" class="ctrl-btn" id="btnPip" title="Картинка в картинці">⧉</button>
+                <button type="button" class="ctrl-btn" id="btnFullscreen" title="На весь екран (F)">⛶</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Рядок діагностики активного потоку -->
+        <div class="stream-status-footer">
+          <div>
+            <span class="status-dot"></span>
+            <span id="statusVoiceText">Озвучка • Студія «Кубик в Кубе»</span>
+          </div>
+          <div id="statusResText">Роздільна здатність: 480P (Безкоштовно)</div>
+        </div>
+      </div>
+
+      <!-- Оцінка глядачів -->
+      <div class="reaction-bar">
+        <div>
+          <strong>Сподобався перегляд?</strong> Оцініть озвучку та якість потоку:
+        </div>
+        <div class="reaction-btns">
+          <button type="button" class="vote-btn like" id="btnVoteLike">
+            👍 Подобається (<span id="likeCountSpan">0</span>)
+          </button>
+          <button type="button" class="vote-btn dislike" id="btnVoteDislike">
+            👎 Не подобається (<span id="dislikeCountSpan">0</span>)
+          </button>
+        </div>
+      </div>
+
+      <!-- Схожі фільми -->
+      <div class="related-block">
+        <h3><span class="section-title-bar"></span> Дивіться також</h3>
+        <div class="related-grid" id="relatedGrid"></div>
+      </div>
+
+      <!-- Відгуки та коментарі -->
+      <div class="comments-block">
+        <h3><span class="section-title-bar"></span> Відгуки глядачів</h3>
+        <form class="comment-form" id="commentForm">
+          <div class="comment-form-row">
+            <input type="text" id="commentAuthorInput" placeholder="Ваше ім'я або нікнейм" />
+            <select id="commentVoiceSelect" class="filter-select">
+              <option value="Український дубляж">Дивився(-лась): Український дубляж (UA)</option>
+              <option value="Кубик в Кубе">Дивився(-лась) в озвучці: Кубик в Кубе (RU)</option>
+            </select>
+          </div>
+          <textarea
+            id="commentTextInput"
+            placeholder="Напишіть враження про фільм, озвучку або якість..."
+            required
+          ></textarea>
+          <div>
+            <button type="submit" class="btn-primary">Залишити коментар</button>
+          </div>
+        </form>
+        <div class="comments-list" id="commentsList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== МОДАЛЬНЕ ВІКНО ПІДПИСКИ «АКАУНТ+» (99 ГРН / МІС) ==================== -->
+  <div class="modal-backdrop" id="plusModal">
+    <div class="modal-window plus-modal-window" role="dialog" aria-modal="true" aria-labelledby="plusModalTitle">
+      <div class="plus-modal-header">
+        <div class="plus-badge-top">👑 REZKAGO PREMIUM</div>
+        <button type="button" class="modal-close" id="btnClosePlusModal" aria-label="Закрити">✕</button>
+      </div>
+
+      <h3 class="plus-title" id="plusModalTitle">Підписка «Акаунт+»</h3>
+      <p class="plus-subtitle">
+        Роздільна здатність <strong>720p HD</strong> доступна лише з активною підпискою <strong>«Акаунт+»</strong>.
+      </p>
+
+      <div class="plus-price-card">
+        <div class="plus-price-main">
+          <span class="plus-price-amount">99 грн</span>
+          <span class="plus-price-period">/ місяць</span>
+        </div>
+        <div class="plus-price-note">Скасування будь-коли • Автопродовження</div>
+      </div>
+
+      <ul class="plus-features-list">
+        <li><span>✓</span> Перегляд усіх фільмів у підвищеній якості <strong>720p HD</strong></li>
+        <li><span>✓</span> Повний доступ до всіх студій озвучки (UA та Кубик в Кубе)</li>
+        <li><span>✓</span> Відсутність реклами та максимальна швидкість потоку</li>
+        <li><span>✓</span> Одночасний перегляд на 3 пристроях (ПК, Smart TV, смартфон)</li>
+      </ul>
+
+      <form class="plus-pay-form" id="plusPayForm">
+        <div class="plus-methods-row">
+          <button type="button" class="pay-method-btn active" data-method="card">💳 Картка Visa / MC</button>
+          <button type="button" class="pay-method-btn" data-method="mono">🐾 Monobank</button>
+          <button type="button" class="pay-method-btn" data-method="privat">🟢 Приват24</button>
+        </div>
+
+        <div class="plus-card-fields" id="plusCardFields">
+          <div class="field-wrap">
+            <label for="mockCardNumber">Номер банківської картки</label>
+            <input type="text" id="mockCardNumber" placeholder="0000 0000 0000 0000" maxlength="19" autocomplete="off" />
+          </div>
+          <div class="form-grid-2">
+            <div class="field-wrap">
+              <label for="mockCardExp">Термін дії</label>
+              <input type="text" id="mockCardExp" placeholder="ММ / РР" maxlength="7" autocomplete="off" />
+            </div>
+            <div class="field-wrap">
+              <label for="mockCardCvv">CVV</label>
+              <input type="password" id="mockCardCvv" placeholder="•••" maxlength="3" autocomplete="off" />
+            </div>
+          </div>
+        </div>
+
+        <div class="plus-pay-error" id="plusPayError"></div>
+
+        <button type="submit" class="btn-plus-submit" id="btnPlusSubmit">
+          👑 Оформити «Акаунт+» за 99 грн / міс
+        </button>
+        <button type="button" class="btn-plus-cancel" id="btnContinueFree480">
+          Продовжити перегляд у 480p безкоштовно
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>RezkaGo</strong> — онлайн-портал фільмів (480p безкоштовно • 👑 720p HD з підпискою «Акаунт+» за 99 грн/міс).
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
