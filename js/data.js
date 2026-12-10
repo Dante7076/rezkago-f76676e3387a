@@ -45,8 +45,8 @@ window.REZKAGO_CATALOG = [
         name: "Кубик в Кубе",
         studioFull: "Російська озвучка • Студія «Кубик в Кубе» (Повний фільм)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/drive-2011.mp4",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/drive-2011.mp4"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/drive-2011.mp4",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/drive-2011.mp4"
         }
       },
       {
@@ -56,8 +56,8 @@ window.REZKAGO_CATALOG = [
         name: "Український дубляж (Postmodern)",
         studioFull: "Українська озвучка • Студія «Postmodern» (Демо-потік)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/drive-2011_ua-dub_480p.webm",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/drive-2011_ua-dub_720p.webm"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/drive-2011_ua-dub_480p.webm",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/drive-2011_ua-dub_720p.webm"
         }
       }
     ],
@@ -118,8 +118,8 @@ window.REZKAGO_CATALOG = [
         name: "Кубик в Кубе",
         studioFull: "Російська озвучка • Студія «Кубик в Кубе» (Повний фільм)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/fight-club-1999.mp4",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/fight-club-1999.mp4"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/fight-club-1999.mp4",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/fight-club-1999.mp4"
         }
       },
       {
@@ -129,8 +129,8 @@ window.REZKAGO_CATALOG = [
         name: "Українська (Так Треба Продакшн)",
         studioFull: "Українська озвучка • Студія «Так Треба Продакшн» (Демо-потік)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/fight-club-1999_ua-dub_480p.webm",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/fight-club-1999_ua-dub_720p.webm"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/fight-club-1999_ua-dub_480p.webm",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/fight-club-1999_ua-dub_720p.webm"
         }
       }
     ],
@@ -192,8 +192,8 @@ window.REZKAGO_CATALOG = [
         name: "Кубик в Кубе",
         studioFull: "Російська озвучка • Студія «Кубик в Кубе» (Повний фільм)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/blade-runner-2049.mp4",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/blade-runner-2049.mp4"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/blade-runner-2049.mp4",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/blade-runner-2049.mp4"
         }
       },
       {
@@ -203,8 +203,8 @@ window.REZKAGO_CATALOG = [
         name: "Український дубляж (Postmodern)",
         studioFull: "Український офіційний дубляж • Студія «Postmodern» (Демо-потік)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/blade-runner-2049_ua-dub_480p.webm",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/blade-runner-2049_ua-dub_720p.webm"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/blade-runner-2049_ua-dub_480p.webm",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/blade-runner-2049_ua-dub_720p.webm"
         }
       }
     ],
@@ -266,8 +266,8 @@ window.REZKAGO_CATALOG = [
         name: "Кубик в Кубе",
         studioFull: "Російська озвучка • Студія «Кубик в Кубе» (Повний фільм)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/jarhead-2005.mp4",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/jarhead-2005.mp4"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/jarhead-2005.mp4",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/jarhead-2005.mp4"
         }
       },
       {
@@ -277,8 +277,8 @@ window.REZKAGO_CATALOG = [
         name: "Українська (Так Треба Продакшн)",
         studioFull: "Українська озвучка • Студія «Так Треба Продакшн» (Демо-потік)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/jarhead-2005_ua-dub_480p.webm",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/jarhead-2005_ua-dub_720p.webm"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/jarhead-2005_ua-dub_480p.webm",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/jarhead-2005_ua-dub_720p.webm"
         }
       }
     ],
@@ -339,8 +339,8 @@ window.REZKAGO_CATALOG = [
         name: "Кубик в Кубе",
         studioFull: "Російська озвучка • Студія «Кубик в Кубе» (Повний фільм)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/boy-in-striped-pyjamas-2008.mp4",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/boy-in-striped-pyjamas-2008.mp4"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/boy-in-striped-pyjamas-2008.mp4",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/boy-in-striped-pyjamas-2008.mp4"
         }
       },
       {
@@ -350,8 +350,8 @@ window.REZKAGO_CATALOG = [
         name: "Українська (Так Треба Продакшн)",
         studioFull: "Українська озвучка • Студія «Так Треба Продакшн» (Демо-потік)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/boy-in-striped-pyjamas-2008_ua-dub_480p.webm",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/boy-in-striped-pyjamas-2008_ua-dub_720p.webm"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/boy-in-striped-pyjamas-2008_ua-dub_480p.webm",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/boy-in-striped-pyjamas-2008_ua-dub_720p.webm"
         }
       }
     ],
@@ -412,8 +412,8 @@ window.REZKAGO_CATALOG = [
         name: "Кубик в Кубе",
         studioFull: "Російська озвучка • Студія «Кубик в Кубе» (Повний фільм)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/28-days-later-2002.mp4",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/28-days-later-2002.mp4"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/28-days-later-2002.mp4",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/28-days-later-2002.mp4"
         }
       },
       {
@@ -423,8 +423,8 @@ window.REZKAGO_CATALOG = [
         name: "Український дубляж (Postmodern)",
         studioFull: "Українська озвучка • Студія «Postmodern» (Демо-потік)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/28-days-later-2002_ua-dub_480p.webm",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/28-days-later-2002_ua-dub_720p.webm"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/28-days-later-2002_ua-dub_480p.webm",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/28-days-later-2002_ua-dub_720p.webm"
         }
       }
     ],
@@ -485,8 +485,8 @@ window.REZKAGO_CATALOG = [
         name: "Кубик в Кубе",
         studioFull: "Російська озвучка • Студія «Кубик в Кубе» (Повний фільм)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/500-days-of-summer-2009.mp4",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/500-days-of-summer-2009.mp4"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/500-days-of-summer-2009.mp4",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/500-days-of-summer-2009.mp4"
         }
       },
       {
@@ -496,8 +496,8 @@ window.REZKAGO_CATALOG = [
         name: "Українська (Так Треба Продакшн)",
         studioFull: "Українська озвучка • Студія «Так Треба Продакшн» (Демо-потік)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/500-days-of-summer-2009_ua-dub_480p.webm",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/500-days-of-summer-2009_ua-dub_480p.webm"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/500-days-of-summer-2009_ua-dub_480p.webm",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/500-days-of-summer-2009_ua-dub_480p.webm"
         }
       }
     ],
@@ -558,8 +558,8 @@ window.REZKAGO_CATALOG = [
         name: "Кубик в Кубе",
         studioFull: "Російська озвучка • Студія «Кубик в Кубе» (Повний фільм)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/silent-hill-2006.mp4",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/silent-hill-2006.mp4"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/silent-hill-2006.mp4",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/silent-hill-2006.mp4"
         }
       },
       {
@@ -569,8 +569,8 @@ window.REZKAGO_CATALOG = [
         name: "Український дубляж (Postmodern)",
         studioFull: "Українська озвучка • Студія «Postmodern» (Демо-потік)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/silent-hill-2006_ua-dub_480p.webm",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/silent-hill-2006_ua-dub_480p.webm"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/silent-hill-2006_ua-dub_480p.webm",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/silent-hill-2006_ua-dub_480p.webm"
         }
       }
     ],
@@ -631,8 +631,8 @@ window.REZKAGO_CATALOG = [
         name: "Кубик в Кубе",
         studioFull: "Російська озвучка • Студія «Кубик в Кубе» (Повний фільм)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/joker-2019.mp4",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/joker-2019.mp4"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/joker-2019.mp4",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/joker-2019.mp4"
         }
       },
       {
@@ -642,8 +642,8 @@ window.REZKAGO_CATALOG = [
         name: "Український дубляж (Postmodern)",
         studioFull: "Український офіційний дубляж • Студія «Postmodern» (Демо-потік)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/joker-2019_ua-dub_480p.webm",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/joker-2019_ua-dub_480p.webm"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/joker-2019_ua-dub_480p.webm",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/joker-2019_ua-dub_480p.webm"
         }
       }
     ],
@@ -704,8 +704,8 @@ window.REZKAGO_CATALOG = [
         name: "Кубик в Кубе",
         studioFull: "Російська озвучка • Студія «Кубик в Кубе» (Повний фільм)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/world-war-z-2013.mp4",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/world-war-z-2013.mp4"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/world-war-z-2013.mp4",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/world-war-z-2013.mp4"
         }
       },
       {
@@ -715,8 +715,8 @@ window.REZKAGO_CATALOG = [
         name: "Український дубляж (Postmodern)",
         studioFull: "Український офіційний дубляж • Студія «Postmodern» (Демо-потік)",
         streams: {
-          "480p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/world-war-z-2013_ua-dub_480p.webm",
-          "720p": "https://github.com/Dante7076/rezkago/releases/download/media-v1/world-war-z-2013_ua-dub_480p.webm"
+          "480p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/world-war-z-2013_ua-dub_480p.webm",
+          "720p": "https://github.com/Dante7076/rezkago-f76676e3387a/releases/download/media-v1/world-war-z-2013_ua-dub_480p.webm"
         }
       }
     ],
